@@ -21,6 +21,15 @@ Na Sprint 3, foi reaproveitada a integração com a API Google Gemini desenvolvi
 Também aproveitamos conceitos e funcionalidades já desenvolvidos anteriormente, como o envio de requisições, o tratamento das respostas e o cálculo de métricas.
 
 A Sprint 3 ampliou as possibilidades do nosso sistema inicial, passando de uma análise baseada apenas em texto para tirar dúvidas sobre o projeto para uma solução multimodal, capaz de receber relatos textuais, imagens e áudios.
+## Configuração e Execução:
+
+Para a utilização da aplicação Web, são necessários inicialmente o navegador atualizado e uma chave API do google gemini. Para configurar basta baixar o repositório para o computador, abrir o arquivo .html, abrir em uma IDE com o vscode e executar a aplicação por meio da extensão "Live Server" e aplicar sua chave API no campo indicado.
+
+Utilização:
+a)Acesso a tela de análise de ocorrências
+b)Escolha o tipo de entrada, seja texto, áudio ou imagem
+c)Marque a opção de consentimento para o envio de dados para API
+d)Clique em Analisar
 
 ## Uso de Inteligência Artificial de forma auxíliar:
 
