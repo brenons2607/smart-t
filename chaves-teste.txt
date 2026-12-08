@@ -1,0 +1,3 @@
+SERVIÇO: Google Gemini
+API: Google AI Studio
+CHAVE: AQ.Ab8RN6Jyrf9dqU6-EezbwBJNdkfYjI90PgDdb3t6zJXu3Nnahw
