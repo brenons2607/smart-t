@@ -25,7 +25,7 @@ A Sprint 3 ampliou as possibilidades do nosso sistema inicial, passando de uma a
 
 Para a utilização da aplicação Web, são necessários inicialmente o navegador atualizado e uma chave API do google gemini. Para configurar basta baixar o repositório para o computador, abrir o arquivo .html, abrir em uma IDE com o vscode e executar a aplicação por meio da extensão "Live Server" e aplicar sua chave API no campo indicado.
 
-Utilização:
+Utilização:<br>
 a)Acesso a tela de análise de ocorrências
 <br>
 b)Escolha o tipo de entrada, seja texto, áudio ou imagem
