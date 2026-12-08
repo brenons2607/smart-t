@@ -39,3 +39,7 @@ d)Clique em Analisar
 Função Base64: auxílio na compreensão e implementação da conversão de arquivos de imagem e áudio para Base64.
 Contexto do Gemini: apoio no aprimoramento e organização das instruções/contexto enviadas à API, definindo como a I.A deveria analisar e devolver uma resposta.
 CSS e interface visual: Utilizamos para criar a parte estética e pra organização dos elementos.
+
+##INTEGRANTES:
+
+-Breno Nascimento e Samuel Duarte
