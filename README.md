@@ -27,8 +27,11 @@ Para a utilização da aplicação Web, são necessários inicialmente o navegad
 
 Utilização:
 a)Acesso a tela de análise de ocorrências
+<br>
 b)Escolha o tipo de entrada, seja texto, áudio ou imagem
+<br>
 c)Marque a opção de consentimento para o envio de dados para API
+<br>
 d)Clique em Analisar
 
 ## Uso de Inteligência Artificial de forma auxíliar:
