@@ -624,9 +624,6 @@ function calcularSobreposicao(pergunta, resposta) {
 }
 
 
-// =====================================================================
-// MONTA AS MÉTRICAS QUE SERÃO MOSTRADAS NA TELA
-// =====================================================================
 function montarMetricas(textoEntrada, textoUsuario, texto, usage, temMidia) {
     // Calcula a estimativa de tokens da entrada e da resposta
     let tokensEntrada = estimarTokens(textoEntrada);
